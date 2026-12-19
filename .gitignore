@@ -1,0 +1,11 @@
+__pycache__/
+receipt-live.json
+catalogue-live.json
+station-table.md
+spatial-live.json
+
+.env
+.venv/
+__pycache__/
+*.partial
+*.log
